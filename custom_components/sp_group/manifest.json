@@ -2,12 +2,12 @@
   "domain": "sp_group",
   "name": "SP Group",
   "after_dependencies": ["recorder"],
-  "codeowners": ["@maci0"],
+  "codeowners": ["@cpwc"],
   "config_flow": true,
-  "documentation": "https://github.com/maci0/home-assistant-sp",
+  "documentation": "https://github.com/cpwc/home-assistant-sp-jwc",
   "integration_type": "hub",
   "iot_class": "cloud_polling",
-  "issue_tracker": "https://github.com/maci0/home-assistant-sp/issues",
+  "issue_tracker": "https://github.com/cpwc/home-assistant-sp-jwc/issues",
   "loggers": ["custom_components.sp_group"],
   "version": "1.8.1"
 }
